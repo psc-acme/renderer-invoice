@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/renderer-invoice",
+    "description": "Package renderer-invoice for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\RendererInvoice\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "league/csv": "^9.0",
+        "symfony/uid": "^7.0",
+        "symfony/validator": "^7.0",
+        "symfony/serializer": "^7.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
